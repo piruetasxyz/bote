@@ -51,3 +51,12 @@ bote-v-0-rev-e:
     Grabados de la base más grandes y con las letras más separadas.
   archivos:
     prueba_pared_bus.stl: Tramo de pared para probar cómo se imprime el agujero del bus de poder
+
+bote-v-1-rev-a:
+  titulo: v1.0 rev-a
+  fecha: noviembre 2026
+  medidas: 207.6 × 132.8 × 64.4 mm
+  descripcion: >-
+    Misma geometría que v0.1 rev-e. La base lleva grabadas tres líneas,
+    popusintes, bote y la versión, orientadas para leerse al dar vuelta la
+    caja de lado, con el jack de la fuente entrando por la izquierda.

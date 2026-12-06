@@ -2,7 +2,7 @@
 
 ## About
 
-bote is an open source hardware 3D-printable Eurorack case by [piruetas](https://piruetas.xyz). It holds 48 hp of 3U modules, with rails at the top and bottom where the panels are screwed in with M3 screws, and an opening in the left wall for the power bus. The design is made in OpenSCAD and uses the shared constants and modules from [popusintes-cajas-paneles](https://github.com/piruetasxyz/popusintes-cajas-paneles), included as a git submodule in `terceros/`. Hardware is licensed under CERN-OHL-P-2.0 and documentation under CC-BY-SA-4.0 (see [LICENSE.md](./LICENSE.md)).
+bote is an open source hardware 3D-printable Eurorack case by [piruetas](https://piruetas.xyz). The latest revision, `v1.0 rev-a`, holds 40 hp of 3U modules with 60 mm of usable depth. It has rails at the top and bottom where the panels are screwed in with M3 screws, posts on the floor to mount the [chufe](https://github.com/piruetasxyz/chufe) power supply and the [chufebu](https://github.com/piruetasxyz/chufebu) power bus, and openings in both side walls for power cables. It prints without supports. The design is made in OpenSCAD and uses the shared constants and modules from [popusintes-cajas-paneles](https://github.com/piruetasxyz/popusintes-cajas-paneles), included as a git submodule in `terceros/`. Hardware is licensed under CERN-OHL-P-2.0 and documentation under CC-BY-SA-4.0 (see [LICENSE.md](./LICENSE.md)).
 
 ## Acerca de
 
@@ -10,14 +10,17 @@ Caja eurorack imprimible en 3D de [piruetas](https://piruetas.xyz), hecha en Ope
 
 ## Características
 
-- 48 hp de ancho para módulos 3U, el máximo par que cabe en la cama de una Bambu Lab X1C.
-- Medidas exteriores: 248.24 × 132.8 × 94.4 mm.
-- Rieles arriba y abajo con agujeros piloto cada 1 hp, donde los tornillos M3 de 6 a 12 mm hacen su propia rosca en el plástico.
+Las de la última revisión, `v1.0 rev-a`:
+
+- 40 hp de ancho para módulos 3U.
+- Medidas exteriores: 207.6 × 132.8 × 64.4 mm.
+- Profundidad útil de 60 mm desde el piso hasta la cara inferior de los paneles, suficiente para los módulos que caben en los 4ms Pods más profundos (55 mm).
+- Rieles arriba y abajo con agujeros piloto de 2.9 mm cada 1 hp, para tornillos M3 de 6 a 12 mm que se pueden atornillar con los dedos, por ejemplo knurlies de Befaco.
 - Rieles con chaflán de 45° por debajo, para imprimir sin soportes con la base sobre la cama.
 - Sin lip perimetral: los paneles se apoyan solo sobre los rieles, con 0.4 mm de holgura en el asiento.
-- Agujero de 90 × 20 mm en la pared izquierda para pasar el bus de poder, por ejemplo [chufebu](https://github.com/piruetasxyz/chufebu).
-- Profundidad útil de 90 mm desde el piso hasta la cara inferior de los paneles.
-- Nombre y versión grabados en la base.
+- Postes en el piso para atornillar con tornillos M3 × 6 mm la fuente [chufe](https://github.com/piruetasxyz/chufe) `v0 rev-b` y el bus [chufebu](https://github.com/piruetasxyz/chufebu) `v0 rev-b`.
+- Agujeros en forma de trapecio en ambas paredes laterales, de 70 mm abajo, 35 mm arriba y 34.4 mm de alto, para pasar los cables de poder. Se imprimen sin soportes.
+- Tres líneas grabadas en la base: `popusintes`, `bote` y la versión.
 
 ## Revisiones
 
@@ -26,6 +29,7 @@ Caja eurorack imprimible en 3D de [piruetas](https://piruetas.xyz), hecha en Ope
 - `v0.1 rev-c`: octubre 2026, 40 hp de ancho y la misma profundidad útil de 80 mm que `rev-b`. El agujero del bus de poder pasa a estar en ambas paredes laterales y sube de 20 a 40 mm de alto. Medidas exteriores: 207.6 × 132.8 × 84.4 mm.
 - `v0.1 rev-d`: noviembre 2026, misma geometría que `rev-c` pero con 60 mm de profundidad útil, suficiente para los módulos que caben en los 4ms Pods más profundos (55 mm). Agrega postes en el piso para atornillar con tornillos M3 × 6 mm la fuente [chufe](https://github.com/piruetasxyz/chufe) `v0 rev-b` (postes de 11 mm, con el jack hacia el agujero de la pared izquierda) y a su derecha el bus [chufebu](https://github.com/piruetasxyz/chufebu) `v0 rev-b` (postes de 6 mm). Los agujeros piloto de los rieles y de los postes suben de 2.6 a 2.9 mm, sin chaflán de entrada, para atornillar con los dedos, por ejemplo con knurlies de Befaco. Para elegir el diámetro antes de imprimir la caja completa está [prueba_agujeros.scad](./hardware/bote-v-0-rev-d/prueba_agujeros.scad), una placa con agujeros de 2.5 a 2.9 mm y chaflanes de entrada de 0, 0.5 y 1 mm, con la misma forma que los de los rieles. Se prueba atornillando desde arriba, el lado con los grabados, como en la caja. Los agujeros del bus de poder dejan 15 mm de pared arriba y abajo, y pasan a ser medias elipses de 90 mm de base y 34.4 mm de alto. Medidas exteriores: 207.6 × 132.8 × 64.4 mm.
 - `v0.1 rev-e`: noviembre 2026, misma geometría que `rev-d`, pero los agujeros del bus de poder pasan a ser trapecios de 70 mm abajo, 35 mm arriba y 34.4 mm de alto, con esquinas redondeadas de 3 mm abajo y 6 mm arriba. Los lados quedan a ~63° de la horizontal, así que se imprimen sin soportes. Para probar cómo se imprime el agujero antes de imprimir la caja completa está [prueba_pared_bus.scad](./hardware/bote-v-0-rev-e/prueba_pared_bus.scad), un tramo de pared con el mismo alto y espesor que el de la caja. Los grabados de la base suben a 10 mm el nombre y 7 mm la versión, con las letras 15% más separadas, para que no se cierren al imprimir contra la cama. Medidas exteriores: 207.6 × 132.8 × 64.4 mm.
+- `v1.0 rev-a`: noviembre 2026, misma geometría que `v0.1 rev-e`. El grabado de la base pasa a tener tres líneas: `popusintes`, `bote` y la versión. El grabado se espeja en x en vez de en y, para que se lea derecho al dar vuelta la caja de lado, como la página de un libro: así, mirando la caja de frente, el jack de chufe entra por la izquierda. Medidas exteriores: 207.6 × 132.8 × 64.4 mm.
 
 ## Desarrollo
 
@@ -78,8 +82,8 @@ El script borra la prevista anterior y actualiza su ruta en `docs/_config.yml`. 
 
 ## Estructura del repositorio
 
-- [hardware/bote-v-0-rev-a](./hardware/bote-v-0-rev-a): archivos fuente de OpenSCAD de la caja. La versión y el ancho en hp están en [versiones.scad](./hardware/bote-v-0-rev-a/versiones.scad).
-- [hardware/bote-v-0-rev-a-fab](./hardware/bote-v-0-rev-a-fab): `.stl` para imprimir la caja.
+- [hardware/bote-v-1-rev-a](./hardware/bote-v-1-rev-a): archivos fuente de OpenSCAD de la última revisión. La versión, las líneas del grabado y el ancho en hp están en [versiones.scad](./hardware/bote-v-1-rev-a/versiones.scad). Las revisiones anteriores están en sus propias carpetas `hardware/bote-v-X-rev-Y/`.
+- [hardware/bote-v-1-rev-a-fab](./hardware/bote-v-1-rev-a-fab): `.stl` para imprimir la caja. Cada revisión tiene su carpeta `-fab`.
 - [terceros/popusintes-cajas-paneles](https://github.com/piruetasxyz/popusintes-cajas-paneles): submódulo de git con las constantes eurorack y las funciones y módulos de OpenSCAD compartidos entre las cajas y paneles de popusintes.
 - [scripts](./scripts): scripts para linting, revisión de sintaxis y exportado a `.stl`.
 - [docs](./docs): página publicada en GitHub Pages, con el visor 3D de los `.stl` de cada revisión.
